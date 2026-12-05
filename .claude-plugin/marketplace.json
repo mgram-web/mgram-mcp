@@ -1,0 +1,32 @@
+{
+  "name": "mgram",
+  "owner": {
+    "name": "MGRAM",
+    "email": "support@mgram.biz"
+  },
+  "metadata": {
+    "description": "MGRAM: Telegram ads from Claude Code"
+  },
+  "plugins": [
+    {
+      "name": "mgram",
+      "source": "./plugins/mgram",
+      "description": "Run Telegram ads from your AI assistant: bot broadcasts, Reply Ads, channel subscribers and bot starts. Quotes first, spends only on approval.",
+      "version": "1.0.0",
+      "author": {
+        "name": "MGRAM",
+        "email": "support@mgram.biz"
+      },
+      "homepage": "https://mgram.biz/en",
+      "license": "MIT",
+      "keywords": [
+        "telegram",
+        "ads",
+        "advertising",
+        "mcp",
+        "marketing"
+      ],
+      "category": "marketing"
+    }
+  ]
+}

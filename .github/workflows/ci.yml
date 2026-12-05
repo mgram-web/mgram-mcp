@@ -1,0 +1,11 @@
+name: manifests
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: JSON manifests parse
+        run: for f in server.json gemini-extension.json glama.json .claude-plugin/marketplace.json plugins/mgram/.claude-plugin/plugin.json plugins/mgram/.mcp.json; do python3 -m json.tool "$f" > /dev/null && echo "ok $f"; done
+      - name: The endpoint answers with an OAuth challenge
+        run: curl -s -o /dev/null -w "%{http_code}" -X POST https://mcp.mgram.biz/mcp -H 'content-type: application/json' -d '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2025-06-18","capabilities":{},"clientInfo":{"name":"ci","version":"1"}}}' | grep -q 401

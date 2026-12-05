@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mgram": {
+      "type": "http",
+      "url": "https://mcp.mgram.biz/mcp"
+    }
+  }
+}

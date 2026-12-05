@@ -1,0 +1,19 @@
+{
+  "name": "mgram",
+  "version": "1.0.0",
+  "description": "Run Telegram ads from your AI assistant: bot broadcasts, Reply Ads, channel subscribers and bot starts. Quotes first, spends only on approval.",
+  "author": {
+    "name": "MGRAM",
+    "email": "support@mgram.biz",
+    "url": "https://mgram.biz"
+  },
+  "homepage": "https://mgram.biz/en/blog/telegram-ads-with-chatgpt-and-claude",
+  "repository": "https://github.com/mgram-web/mgram-mcp",
+  "license": "MIT",
+  "keywords": [
+    "telegram",
+    "ads",
+    "advertising",
+    "mcp"
+  ]
+}
